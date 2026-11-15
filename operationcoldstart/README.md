@@ -5,7 +5,7 @@
 Begin by scanning `TARGET_IP` with `nmap`.
 
 ```bash
-root@ip-10-66-84-249:~# nmap -sV -sC -p- TARGET_IP
+root@ip-ATTACKER_IP:~# nmap -sV -sC -p- TARGET_IP
 Starting Nmap 7.94SVN ( https://nmap.org ) at 
 Nmap scan report for ip-TARGET_IP.ec2.internal (TARGET_IP)
 Host is up (0.00016s latency).
@@ -134,7 +134,7 @@ Nmap done: 1 IP address (1 host up) scanned in 128.96 seconds
 Use `gobuster` to map out the directory structure of the `TARGET_IP` website. 
 
 ```yaml
-oot@ip-10-66-84-249:~# gobuster dir --url http://TARGET_IP/ -w /usr/share/wordlists/SecLists/Discovery/Web-Content/directory-list-2.3-big.txt -r -x html,php,txt
+oot@ip-ATTACKER_IP:~# gobuster dir --url http://TARGET_IP/ -w /usr/share/wordlists/SecLists/Discovery/Web-Content/directory-list-2.3-big.txt -r -x html,php,txt
 ===============================================================
 Gobuster v3.6
 by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
@@ -162,7 +162,7 @@ Finished
 Inspect `http://TARGET_IP/` to discover a URL preview page, which cannot be used for now since it filters requests by an unknown `hostname` allowlist.
 
 ```html
-root@ip-10-66-84-249:~# curl -sX GET http://TARGET_IP/ | sed '/<style\b/,/<\/style>/d'
+root@ip-ATTACKER_IP:~# curl -sX GET http://TARGET_IP/ | sed '/<style\b/,/<\/style>/d'
 <!DOCTYPE html>
 <html lang="en">
 <head>
