@@ -2,7 +2,7 @@
 
 ## AI
 
-[![Pre Security](certificates/Certification_AI_Security_THM-NHWOQAZFYY)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-NHWOQAZFYY.pdf)
+[![AI Security](certificates/Certification_AI_Security_THM-NHWOQAZFYY.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-NHWOQAZFYY.pdf)
 
 ## Security Engineer
 
