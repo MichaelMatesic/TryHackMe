@@ -13,7 +13,16 @@ AI is the new attack surface. Learn to break it, defend it, and secure it from t
 
 ## Security Engineer
 
-[![Pre Security](certificates/Certification_Security_Engineer_THM-YQSWFKSGGA.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-YQSWFKSGGA.pdf)
+[![DevSecOps](certificates/Certification_DevSecOps_THM-NFOWLYINP6.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-NFOWLYINP6.pdf)
+
+Acquire specialization in DevSecOps or broaden your understanding of product security.
+
+- Hands-on CI/CD Pipeline Security
+- Introduction to Securing IaC
+- Containerisation Security
+- Applications of DevSecOps Frameworks
+
+[![Security Engineer](certificates/Certification_Security_Engineer_THM-YQSWFKSGGA.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-YQSWFKSGGA.pdf)
 
 Learn the skills required to jumpstart your career in security engineering.
 
@@ -24,7 +33,7 @@ Learn the skills required to jumpstart your career in security engineering.
 
 ## Penetration Tester
 
-[![Pre Security](certificates/Certification_Jr_Penetration_Tester_THM-LN8OMMOSZF.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-LN8OMMOSZF.pdf)
+[![Jr Penetration Tester](certificates/Certification_Jr_Penetration_Tester_THM-LN8OMMOSZF.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-LN8OMMOSZF.pdf)
 
 Learn the essential skills to break into penetration testing.
 
@@ -35,7 +44,7 @@ Learn the essential skills to break into penetration testing.
 
 ## Security Analyst
 
-[![Pre Security](certificates/Certification_SOC_Level_1_THM-6TNYVBNYWV.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-6TNYVBNYWV.pdf)
+[![SOC Level 1](certificates/Certification_SOC_Level_1_THM-6TNYVBNYWV.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-6TNYVBNYWV.pdf)
 
 Learn the skills needed to jumpstart your career as a SOC Level 1 Analyst or Security Analyst.
 
@@ -46,7 +55,7 @@ Learn the skills needed to jumpstart your career as a SOC Level 1 Analyst or Sec
 
 ## Cyber Security Foundations
 
-[![Pyber Security 101](certificates/Certification_Cyber_Security_101_THM-NCL1E0ANE3.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-NCL1E0ANE3.pdf)
+[![Cyber Security 101](certificates/Certification_Cyber_Security_101_THM-NCL1E0ANE3.png)](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-NCL1E0ANE3.pdf)
 
 Learn everything you need to embark on a career path in offensive or defensive cyber security.
 
