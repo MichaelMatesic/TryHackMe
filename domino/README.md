@@ -5,7 +5,7 @@
 Begin by scanning `TARGET_IP` with `nmap`.
 
 ```bash
-root@ip-ATTACKER_IP:~# nmap -sV -sC -p- TARGET_IP
+root@ip-ATTACKER_IP:~# nmap -sCV -p- TARGET_IP
 Starting Nmap 7.94SVN ( https://nmap.org ) at 
 Nmap scan report for ip-TARGET_IP.ec2.internal (TARGET_IP)
 Host is up (0.00039s latency).

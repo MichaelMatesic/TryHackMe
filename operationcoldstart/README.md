@@ -5,7 +5,7 @@
 Begin by scanning `TARGET_IP` with `nmap`.
 
 ```bash
-root@ip-ATTACKER_IP:~# nmap -sV -sC -p- TARGET_IP
+root@ip-ATTACKER_IP:~# nmap -sCV -p- TARGET_IP
 Starting Nmap 7.94SVN ( https://nmap.org ) at 
 Nmap scan report for ip-TARGET_IP.ec2.internal (TARGET_IP)
 Host is up (0.00016s latency).
@@ -543,13 +543,10 @@ root
 rootbash-5.2# id
 uid=1001(webdev) gid=1001(webdev) euid=0(root) groups=1001(webdev)
 rootbash-5.2# cd /root/
-rootbash-5.2# ls -l
-total 8
--rw------- 1 root root   38 May  9  2026 flag.txt
-drwxr-xr-x 4 root root 4096 Oct 22  2024 snap
+rootbash-5.2# ls
+flag.txt  snap
 rootbash-5.2# cat flag.txt 
 THM{e6ee84a483d67ade06936fcfd1433e8a}
-rootbash-5.2# 
 ```
 
 The captured flag is **THM{e6ee84a483d67ade06936fcfd1433e8a}**.
